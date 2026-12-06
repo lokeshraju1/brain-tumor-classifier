@@ -3,3 +3,4 @@ sample_data/
 drive/
 *.log
 __pycache__/
+*.h5
