@@ -1,0 +1,5 @@
+.config/
+sample_data/
+drive/
+*.log
+__pycache__/
